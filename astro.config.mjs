@@ -11,6 +11,8 @@ const tailwindPlugin = /** @type {any} */ (tailwindcss())
 // https://astro.build/config
 export default defineConfig({
   site: 'https://jtbimaginative.com',
+  // Keeps the spaces between inline elements, as in "Learn more »"
+  compressHTML: true,
   env: {
     schema: {
       PUBLIC_SANITY_STUDIO_PROJECT_ID: envField.string({
