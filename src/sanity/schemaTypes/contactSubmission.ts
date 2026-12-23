@@ -1,4 +1,6 @@
-import { ArchiveIcon, CheckmarkCircleIcon, EnvelopeIcon } from '@sanity/icons'
+import { ArchiveIcon } from '@sanity/icons/Archive'
+import { CheckmarkCircleIcon } from '@sanity/icons/CheckmarkCircle'
+import { EnvelopeIcon } from '@sanity/icons/Envelope'
 import { defineField, defineType } from 'sanity'
 
 export default defineType({

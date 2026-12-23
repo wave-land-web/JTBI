@@ -1,4 +1,4 @@
-import { PlayIcon } from '@sanity/icons'
+import { PlayIcon } from '@sanity/icons/Play'
 import { createElement } from 'react'
 import { defineField, defineType } from 'sanity'
 import { colSpanField, rowSpanField } from './gallerySpans'

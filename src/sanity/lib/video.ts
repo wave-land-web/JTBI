@@ -14,7 +14,7 @@
  * so callers fall back to the sibling image.
  */
 
-import type { SanityAsset } from '@sanity/image-url/lib/types/types'
+import type { SanityAsset } from '@sanity/image-url'
 import type { MuxVideo, SanityMediaItem } from './types'
 import {
   hasAsset,
