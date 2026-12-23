@@ -288,11 +288,10 @@ export const POST: APIRoute = async ({ request }) => {
   } catch (error) {
     // Handle Zod validation errors
     if (error instanceof z.ZodError) {
-      const fieldErrors = error.flatten().fieldErrors
-      const firstError = Object.values(fieldErrors)[0]?.[0]
+      const firstError = error.issues[0]?.message
       const message = firstError || 'Please check your form and try again'
 
-      console.error('Validation error:', fieldErrors)
+      console.error('Validation error:', z.flattenError(error).fieldErrors)
       return new Response(
         JSON.stringify({
           success: false,

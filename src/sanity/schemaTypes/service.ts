@@ -1,4 +1,4 @@
-import { DashboardIcon } from '@sanity/icons'
+import { DashboardIcon } from '@sanity/icons/Dashboard'
 import { defineField, defineType } from 'sanity'
 
 export default defineType({

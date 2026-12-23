@@ -1,4 +1,4 @@
-import { CloseIcon } from '@sanity/icons'
+import { CloseIcon } from '@sanity/icons/Close'
 import { defineField, defineType } from 'sanity'
 
 export default defineType({

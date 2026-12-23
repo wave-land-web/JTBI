@@ -1,17 +1,15 @@
-import {
-  BellIcon,
-  CloseIcon,
-  CogIcon,
-  DashboardIcon,
-  DocumentTextIcon,
-  EnvelopeIcon,
-  FolderIcon,
-  HomeIcon,
-  ImagesIcon,
-  ProjectsIcon,
-  StarIcon,
-  TagIcon,
-} from '@sanity/icons'
+import { BellIcon } from '@sanity/icons/Bell'
+import { CloseIcon } from '@sanity/icons/Close'
+import { CogIcon } from '@sanity/icons/Cog'
+import { DashboardIcon } from '@sanity/icons/Dashboard'
+import { DocumentTextIcon } from '@sanity/icons/DocumentText'
+import { EnvelopeIcon } from '@sanity/icons/Envelope'
+import { FolderIcon } from '@sanity/icons/Folder'
+import { HomeIcon } from '@sanity/icons/Home'
+import { ImagesIcon } from '@sanity/icons/Images'
+import { ProjectsIcon } from '@sanity/icons/Projects'
+import { StarIcon } from '@sanity/icons/Star'
+import { TagIcon } from '@sanity/icons/Tag'
 import type { ComponentType } from 'react'
 import type { StructureBuilder, StructureResolver } from 'sanity/structure'
 

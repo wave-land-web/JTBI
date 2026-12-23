@@ -1,4 +1,4 @@
-import { ProjectsIcon } from '@sanity/icons'
+import { ProjectsIcon } from '@sanity/icons/Projects'
 import { defineArrayMember, defineField, defineType } from 'sanity'
 import { COLOR_FIELD_DESCRIPTION, cssColorValidation } from './shared/cssColor'
 import { hiddenField } from './shared/hidden'

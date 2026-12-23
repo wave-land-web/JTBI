@@ -12,7 +12,7 @@
 
 import { sanityClient } from 'sanity:client'
 import imageUrlBuilder from '@sanity/image-url'
-import type { SanityAsset } from '@sanity/image-url/lib/types/types'
+import type { SanityAsset } from '@sanity/image-url'
 
 export const imageBuilder = imageUrlBuilder(sanityClient)
 
